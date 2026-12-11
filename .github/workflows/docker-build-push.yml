@@ -23,6 +23,10 @@ jobs:
         with:
           dotnet-version: '10.0.x'
 
+      # Show which SDK is selected (global.json pins the .NET 10 SDK)
+      - name: Show .NET SDK info
+        run: dotnet --version
+
       # Step 3: Restore dependencies
       - name: Restore NuGet dependencies
         run: dotnet restore xml-formatter.csproj
@@ -52,6 +56,7 @@ jobs:
         uses: docker/build-push-action@v5
         with:
           context: .
+          pull: true
           push: true
           tags: freelyit/xml-formatter:latest
           cache-from: type=registry,ref=freelyit/xml-formatter:buildcache
