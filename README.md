@@ -32,7 +32,7 @@ A live demo can be found at [https://xml-formatter.apps.freelyit.nl/](https://xm
 
 ### Prerequisites
 
-- .NET 10.0 SDK
+- .NET 10.0 SDK (the latest 10.0 patch is recommended; `global.json` pins the SDK to the 10.0 line)
 - Docker (optional, for containerized deployment)
 
 ### Running Locally
