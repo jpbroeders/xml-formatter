@@ -8,8 +8,6 @@ This is a client-side XML formatter that runs in a .NET 10 Docker container. The
 
 **Privacy First**: There is no backend processing or database. All XML formatting happens client-side in your browser using JavaScript. Nothing will be stored or sent to any server.
 
-A live demo can be found at [https://xml-formatter.apps.freelyit.nl/](https://xml-formatter.apps.freelyit.nl/)
-
 ## Features
 
 - **Client-side Processing**: All XML parsing and formatting happens in your browser
