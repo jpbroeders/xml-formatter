@@ -15,7 +15,6 @@ This is a client-side XML formatter that runs in a .NET 10 Docker container. The
 - **Error Handling**: Clear error messages for invalid XML
 - **Copy to Clipboard**: One-click copy of formatted XML
 - **Clear Function**: Quick clear of both input and output
-- **Backslash Handling**: Automatically strips backslash characters before parsing
 - **Lightweight**: Minimal dependencies, fast loading
 - **Privacy**: No data is sent to any server
 
